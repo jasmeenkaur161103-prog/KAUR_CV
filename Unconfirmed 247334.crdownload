@@ -1,0 +1,29 @@
+/* Edit this file to update site content. Images/CV: drop files into assets/ using these names. */
+const SITE={name:"Jasmeen Kaur",linkedin:"https://www.linkedin.com/in/jasmeen-kaur-a13a40289/",email:"jasmeen.kaur161103@gmail.com",phone:"+91 7719758878",github:"https://github.com/jasmeenkaur161103-prog",photo:"assets/images/profile.jpg",cv:"assets/cv/Jasmeen_Kaur_CV.pdf"};
+const PROJECTS=[
+{id:"smartkhata",title:"SmartKhata AI",sub:"AI-Powered Accounting Application",type:"Academic Project",date:"Sept 2026",img:"assets/images/smartkhata.jpg",tags:["AI","FinTech","Accounting","GST"],
+ summary:"An AI-powered accounting solution designed for small businesses to simplify day-to-day financial management.",
+ features:["Expense tracking","Invoicing","GST calculation","Cash flow monitoring","Automated transaction classification to simplify accounting"],
+ live:"https://jasmeenkaur161103-prog.github.io/SmartKhata-AI/",links:[]},
+{id:"sidona",title:"Sidona Industries",sub:"Operations Management Study (Gur Manufacturing)",type:"Operations Management Study",date:"Nov 2026",img:"assets/images/sidona.jpg",tags:["Operations","Manufacturing","Process Improvement"],
+ summary:"An industrial study of jaggery manufacturing at Sidona Industries Pvt. Ltd., covering how the plant runs and where it can improve.",
+ features:["Analysis of production processes","Capacity utilization and inventory management","Operational efficiency review","Process improvement opportunities identified","Proposed digital application for production records and financial management"],
+ live:"",links:[{label:"Transformation Process in the Factory (Video)",url:""}]},
+{id:"colgate",title:"Colgate-Palmolive (India) Ltd.",sub:"Corporate Finance: Capital Structure & WACC Analysis",type:"Corporate Finance Project",date:"Oct 2026",img:"assets/images/colgate.jpg",tags:["Corporate Finance","WACC","Capital Structure","FMCG"],
+ summary:"An analysis of the company's capital structure and its Weighted Average Cost of Capital, benchmarked against the FMCG sector.",
+ features:["Capital structure analysis","Weighted Average Cost of Capital (WACC) evaluation","Comparison of financial performance with FMCG sector benchmarks","Assessment of financing decisions"],
+ live:"",links:[{label:"Project Report / Presentation",url:""}]},
+{id:"renewable",title:"Renewable Energy Development in India",sub:"Statistical Analysis under SDG 7",type:"Research Paper",date:"Sept – Oct 2026",img:"assets/images/renewable.jpg",tags:["Research","Statistics","SDG 7","Renewable Energy"],
+ summary:"A descriptive statistical analysis of India's renewable energy growth from 2014–15 to 2025–26, using secondary data.",
+ features:["Trends in solar, wind, hydro and bio-power","Progress evaluation against UN SDG 7 (Affordable and Clean Energy)","Descriptive statistical analysis of secondary data"],
+ live:"",links:[{label:"Research Paper (PDF)",url:""}]}];
+const SKILLS=[ /* levels are self-ratings: adjust to your own view */
+{g:"Finance",i:"📊",items:[["Corporate Finance & Capital Structure",85],["Financial Accounting",80],["Statistical Analysis",75]]},
+{g:"FinTech",i:"💳",items:[["FinTech Fundamentals",80],["Digital Accounting Solutions",75]]},
+{g:"Artificial Intelligence",i:"🤖",items:[["AI Tools (ChatGPT, Claude)",85],["Prompt Engineering",80],["Responsible AI & Ethics",75]]},
+{g:"Excel & Tools",i:"🧰",items:[["MS Excel",85],["MS Word & PowerPoint",85],["Canva",85],["GitHub",70]]},
+{g:"Leadership & Communication",i:"🤝",items:[["Communication",90],["Time Management",85],["Conflict Resolution",80],["Leadership Development",80],["Work Assessment",80]]}];
+const CERTS=[{n:"Introduction to FinTech",by:"LinkedIn Learning"},
+...["AI in Spreadsheets","Prompt Engineering","Agentic AI","AI Literacy Essentials (EY)","NewGen AI Future-Ready Skills (LPU)","Entrepreneurship & Innovation","AI-Powered Cybersecurity","Responsible AI & Ethics (EY)"].map(n=>({n,by:"EY Learning"})),
+{n:"Financial Accounting",by:"Lyallpur Khalsa College"},{n:"Basic MS Excel",by:"Goskills"}];
+const GALLERY=[["Academic","Academic event 1"],["Academic","Academic event 2"],["Achievements","Merit rank recognition"],["Achievements","Achievement 2"],["Projects","SmartKhata AI"],["Projects","Project showcase"]].map((g,i)=>({cat:g[0],cap:g[1],src:`assets/images/gallery-${i+1}.jpg`}));
